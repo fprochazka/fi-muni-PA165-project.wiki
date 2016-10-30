@@ -18,6 +18,7 @@ Next it should support entering information related to particular match between 
 
 ## Contents
 
-* Model
+* [System use-cases](https://github.com/fprochazka/fi-muni-PA165-project/wiki/System-use-cases)
+* [Model](https://github.com/fprochazka/fi-muni-PA165-project/wiki/Model-classes)
 * UI
 * ...
